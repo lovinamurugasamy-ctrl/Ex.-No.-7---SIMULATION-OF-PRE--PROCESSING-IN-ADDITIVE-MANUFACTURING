@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+# Ex. No. 6  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 02.12.2026 
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -44,9 +44,13 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="670" height="447" alt="Screenshot 2026-12-02 190927" src="https://github.com/user-attachments/assets/5506796b-8b25-4fa3-939f-48e6f6a958d7" />
+<img width="706" height="373" alt="Screenshot 2026-12-02 190944" src="https://github.com/user-attachments/assets/7f12395e-fd9e-43f3-acf9-8fc815145890" />
+<img width="707" height="661" alt="Screenshot 2026-12-02 190912" src="https://github.com/user-attachments/assets/a995e4ac-77d0-4871-a55d-75a3447f4bd3" />
+<img width="706" height="627" alt="Screenshot 2026-12-02 190835" src="https://github.com/user-attachments/assets/bfc7cd96-c6d6-445b-8948-0975d3a3b7ac" />
 
-### Name:
-### Register Number:
+### Name: LOVINA.M
+### Register Number: 26019116
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
